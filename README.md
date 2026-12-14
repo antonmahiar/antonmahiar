@@ -7,7 +7,7 @@ Me interesa el desarrollo de software de principio a fin: desde diseñar una int
 ## 🚀 Sobre mí
 
 - 🎓 Estudio 2º de DAM en el Liceo La Paz
-- 💻 Trabajo sobre todo con **Java**, **JavaFX** e **Hibernate**
+- 💻 Trabajo sobre todo con **Java**, **JavaFX** e **React Nive**
 - 🌐 También me gusta el desarrollo web con **HTML** y **CSS**
 - 🌱 Ahora mismo sigo aprendiendo sobre persistencia de datos, arquitectura de aplicaciones y buenas prácticas con Git
 
